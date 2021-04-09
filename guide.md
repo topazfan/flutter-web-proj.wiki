@@ -3,8 +3,9 @@ https://flutter.dev/docs/get-started/web
 
 ## run the project 
 -- show picture without cors check
-flutter run --web-renderer html
-flutter run -d chrome --web-hostname=127.0.0.1 --web-port=8200
+
+1. flutter run --web-renderer html
+2. flutter run -d chrome --web-hostname=127.0.0.1 --web-port=8200
 
 ## cookie
 1. Must open the withCredentials, This means if the http login api get the token from the backend and returned response header 'Set-Cookie'. It's will automatically setting the cookie value list in the [Application-Storage-Cookies] on the web browser behalf. And after that it will attached this value to the request headers 'Cookie' in each http request.
