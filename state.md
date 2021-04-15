@@ -12,4 +12,5 @@ Consumer(
         }
 )
 
+[consumer widget not rebuild](https://stackoverflow.com/questions/65761240/consumer-not-rebuilding-ui-using-riverpod)
 
